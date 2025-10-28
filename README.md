@@ -10,6 +10,6 @@
 ## ⚙️ Установка и запуск
 
 ```bash
-git clone 
+git clone //github.com/alilnil7/event-reservation-system.git
 cd booking-system
 npm install
